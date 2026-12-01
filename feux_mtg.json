@@ -1,8 +1,8 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-01T18:31:41+00:00",
-  "periode_debut": "20261201181000",
-  "periode_fin": "20261201182000",
+  "mis_a_jour": "2026-12-01T18:41:44+00:00",
+  "periode_debut": "20261201182000",
+  "periode_fin": "20261201183000",
   "nombre": 1,
   "nombre_confirmes": 0,
   "seuil_confirmation_trames": 2,
@@ -17,7 +17,7 @@
       "duree_min": 6080,
       "premiere_detection": "20261127010000",
       "derniere_detection": "20261201062000",
-      "derniere_vue_min": 731
+      "derniere_vue_min": 741
     }
   ]
 }
