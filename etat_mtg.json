@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-05T23:12:38+00:00",
+  "mis_a_jour": "2026-12-05T23:20:40+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -70,7 +70,7 @@
       "premiere": "20261127010000",
       "derniere": "20261205223000",
       "n_trames": 60,
-      "derniere_vue_min": 42,
+      "derniere_vue_min": 50,
       "permanente": true,
       "duree_min": 12810,
       "confirme": false,
@@ -103,7 +103,7 @@
       "premiere": "20261202194000",
       "derniere": "20261205200000",
       "n_trames": 18,
-      "derniere_vue_min": 192,
+      "derniere_vue_min": 200,
       "permanente": true,
       "duree_min": 4340,
       "confirme": false,
@@ -121,7 +121,7 @@
       "premiere": "20261205181000",
       "derniere": "20261205183000",
       "n_trames": 3,
-      "derniere_vue_min": 282,
+      "derniere_vue_min": 290,
       "permanente": false,
       "duree_min": 20,
       "confirme": true,
