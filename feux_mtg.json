@@ -1,8 +1,8 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-06T23:00:50+00:00",
-  "periode_debut": "20261206224000",
-  "periode_fin": "20261206225000",
+  "mis_a_jour": "2026-12-06T23:10:37+00:00",
+  "periode_debut": "20261206225000",
+  "periode_fin": "20261206230000",
   "nombre": 6,
   "nombre_confirmes": 0,
   "seuil_confirmation_trames": 2,
@@ -14,21 +14,21 @@
       "categorie": 3,
       "statut": "PERMANENT",
       "n_trames": 60,
-      "duree_min": 14260,
+      "duree_min": 14270,
       "premiere_detection": "20261127010000",
-      "derniere_detection": "20261206224000",
+      "derniere_detection": "20261206225000",
       "derniere_vue_min": 20
     },
     {
       "lat": 36.7488,
-      "lon": 6.2576,
+      "lon": 6.2578,
       "categorie": 3,
       "statut": "PERMANENT",
-      "n_trames": 21,
-      "duree_min": 5810,
+      "n_trames": 22,
+      "duree_min": 5950,
       "premiere_detection": "20261202194000",
-      "derniere_detection": "20261206203000",
-      "derniere_vue_min": 150
+      "derniere_detection": "20261206225000",
+      "derniere_vue_min": 20
     },
     {
       "lat": 32.4878,
@@ -39,7 +39,7 @@
       "duree_min": 0,
       "premiere_detection": "20261206061000",
       "derniere_detection": "20261206061000",
-      "derniere_vue_min": 1010
+      "derniere_vue_min": 1020
     },
     {
       "lat": 33.4108,
@@ -50,7 +50,7 @@
       "duree_min": 0,
       "premiere_detection": "20261206113000",
       "derniere_detection": "20261206113000",
-      "derniere_vue_min": 690
+      "derniere_vue_min": 700
     },
     {
       "lat": 33.3651,
@@ -61,7 +61,7 @@
       "duree_min": 0,
       "premiere_detection": "20261206115000",
       "derniere_detection": "20261206115000",
-      "derniere_vue_min": 670
+      "derniere_vue_min": 680
     },
     {
       "lat": 36.7148,
@@ -72,7 +72,7 @@
       "duree_min": 0,
       "premiere_detection": "20261206123000",
       "derniere_detection": "20261206123000",
-      "derniere_vue_min": 630
+      "derniere_vue_min": 640
     }
   ]
 }
