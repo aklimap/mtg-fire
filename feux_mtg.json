@@ -1,8 +1,8 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-08T16:40:50+00:00",
-  "periode_debut": "20261208162000",
-  "periode_fin": "20261208163000",
+  "mis_a_jour": "2026-12-08T16:50:44+00:00",
+  "periode_debut": "20261208163000",
+  "periode_fin": "20261208164000",
   "nombre": 7,
   "nombre_confirmes": 2,
   "seuil_confirmation_trames": 2,
@@ -14,10 +14,10 @@
       "categorie": 3,
       "statut": "PERMANENT",
       "n_trames": 60,
-      "duree_min": 16150,
+      "duree_min": 16770,
       "premiere_detection": "20261127010000",
-      "derniere_detection": "20261208061000",
-      "derniere_vue_min": 630
+      "derniere_detection": "20261208163000",
+      "derniere_vue_min": 20
     },
     {
       "lat": 36.7485,
@@ -28,7 +28,7 @@
       "duree_min": 7550,
       "premiere_detection": "20261202194000",
       "derniere_detection": "20261208013000",
-      "derniere_vue_min": 910
+      "derniere_vue_min": 920
     },
     {
       "lat": 36.2183,
@@ -39,7 +39,7 @@
       "duree_min": 100,
       "premiere_detection": "20261207175000",
       "derniere_detection": "20261207193000",
-      "derniere_vue_min": 1270
+      "derniere_vue_min": 1280
     },
     {
       "lat": 37.0671,
@@ -50,7 +50,7 @@
       "duree_min": 10,
       "premiere_detection": "20261208113000",
       "derniere_detection": "20261208114000",
-      "derniere_vue_min": 300
+      "derniere_vue_min": 310
     },
     {
       "lat": 36.5724,
@@ -61,7 +61,7 @@
       "duree_min": 0,
       "premiere_detection": "20261207172000",
       "derniere_detection": "20261207172000",
-      "derniere_vue_min": 1400
+      "derniere_vue_min": 1410
     },
     {
       "lat": 31.5039,
@@ -72,7 +72,7 @@
       "duree_min": 0,
       "premiere_detection": "20261208105000",
       "derniere_detection": "20261208105000",
-      "derniere_vue_min": 350
+      "derniere_vue_min": 360
     },
     {
       "lat": 31.1726,
@@ -83,7 +83,7 @@
       "duree_min": 0,
       "premiere_detection": "20261208111000",
       "derniere_detection": "20261208111000",
-      "derniere_vue_min": 330
+      "derniere_vue_min": 340
     }
   ]
 }
