@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-08T17:10:44+00:00",
+  "mis_a_jour": "2026-12-08T17:20:51+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -70,7 +70,7 @@
       "premiere": "20261127010000",
       "derniere": "20261208163000",
       "n_trames": 60,
-      "derniere_vue_min": 40,
+      "derniere_vue_min": 50,
       "permanente": true,
       "duree_min": 16770,
       "confirme": false,
@@ -118,7 +118,7 @@
       "premiere": "20261202194000",
       "derniere": "20261208165000",
       "n_trames": 33,
-      "derniere_vue_min": 20,
+      "derniere_vue_min": 30,
       "permanente": true,
       "duree_min": 8470,
       "confirme": false,
@@ -139,7 +139,7 @@
       "premiere": "20261207175000",
       "derniere": "20261207193000",
       "n_trames": 6,
-      "derniere_vue_min": 1300,
+      "derniere_vue_min": 1310,
       "permanente": false,
       "duree_min": 100,
       "confirme": true,
@@ -156,27 +156,11 @@
       "premiere": "20261208113000",
       "derniere": "20261208114000",
       "n_trames": 2,
-      "derniere_vue_min": 330,
+      "derniere_vue_min": 340,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
       "statut": "CONFIRME"
-    },
-    {
-      "lat": 36.5724,
-      "lon": 5.0624,
-      "categorie_max": 2,
-      "trames": [
-        "20261207172000"
-      ],
-      "premiere": "20261207172000",
-      "derniere": "20261207172000",
-      "n_trames": 1,
-      "derniere_vue_min": 1430,
-      "permanente": false,
-      "duree_min": 0,
-      "confirme": false,
-      "statut": "EN_ATTENTE"
     },
     {
       "lat": 31.5039,
@@ -188,7 +172,7 @@
       "premiere": "20261208105000",
       "derniere": "20261208105000",
       "n_trames": 1,
-      "derniere_vue_min": 380,
+      "derniere_vue_min": 390,
       "permanente": false,
       "duree_min": 0,
       "confirme": false,
@@ -204,7 +188,7 @@
       "premiere": "20261208111000",
       "derniere": "20261208111000",
       "n_trames": 1,
-      "derniere_vue_min": 360,
+      "derniere_vue_min": 370,
       "permanente": false,
       "duree_min": 0,
       "confirme": false,
