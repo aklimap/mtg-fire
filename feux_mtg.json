@@ -1,8 +1,8 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-08T20:10:48+00:00",
-  "periode_debut": "20261208195000",
-  "periode_fin": "20261208200000",
+  "mis_a_jour": "2026-12-08T20:20:46+00:00",
+  "periode_debut": "20261208200000",
+  "periode_fin": "20261208201000",
   "nombre": 7,
   "nombre_confirmes": 3,
   "seuil_confirmation_trames": 2,
@@ -14,10 +14,10 @@
       "categorie": 3,
       "statut": "PERMANENT",
       "n_trames": 60,
-      "duree_min": 16940,
+      "duree_min": 16980,
       "premiere_detection": "20261127010000",
-      "derniere_detection": "20261208192000",
-      "derniere_vue_min": 50
+      "derniere_detection": "20261208200000",
+      "derniere_vue_min": 20
     },
     {
       "lat": 36.7476,
@@ -28,7 +28,7 @@
       "duree_min": 8500,
       "premiere_detection": "20261202194000",
       "derniere_detection": "20261208172000",
-      "derniere_vue_min": 170
+      "derniere_vue_min": 180
     },
     {
       "lat": 33.0197,
@@ -39,7 +39,7 @@
       "duree_min": 20,
       "premiere_detection": "20261208184000",
       "derniere_detection": "20261208190000",
-      "derniere_vue_min": 70
+      "derniere_vue_min": 80
     },
     {
       "lat": 33.0435,
@@ -50,7 +50,7 @@
       "duree_min": 20,
       "premiere_detection": "20261208184000",
       "derniere_detection": "20261208190000",
-      "derniere_vue_min": 70
+      "derniere_vue_min": 80
     },
     {
       "lat": 37.0671,
@@ -61,7 +61,7 @@
       "duree_min": 10,
       "premiere_detection": "20261208113000",
       "derniere_detection": "20261208114000",
-      "derniere_vue_min": 510
+      "derniere_vue_min": 520
     },
     {
       "lat": 31.5039,
@@ -72,7 +72,7 @@
       "duree_min": 0,
       "premiere_detection": "20261208105000",
       "derniere_detection": "20261208105000",
-      "derniere_vue_min": 560
+      "derniere_vue_min": 570
     },
     {
       "lat": 31.1726,
@@ -83,7 +83,7 @@
       "duree_min": 0,
       "premiere_detection": "20261208111000",
       "derniere_detection": "20261208111000",
-      "derniere_vue_min": 540
+      "derniere_vue_min": 550
     }
   ]
 }
