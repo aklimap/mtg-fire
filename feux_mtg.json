@@ -1,8 +1,8 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-09T00:20:44+00:00",
-  "periode_debut": "20261209000000",
-  "periode_fin": "20261209001000",
+  "mis_a_jour": "2026-12-09T00:30:52+00:00",
+  "periode_debut": "20261209001000",
+  "periode_fin": "20261209002000",
   "nombre": 7,
   "nombre_confirmes": 3,
   "seuil_confirmation_trames": 2,
@@ -14,10 +14,10 @@
       "categorie": 3,
       "statut": "PERMANENT",
       "n_trames": 60,
-      "duree_min": 17200,
+      "duree_min": 17230,
       "premiere_detection": "20261127010000",
-      "derniere_detection": "20261208234000",
-      "derniere_vue_min": 40
+      "derniere_detection": "20261209001000",
+      "derniere_vue_min": 20
     },
     {
       "lat": 36.7475,
@@ -28,7 +28,7 @@
       "duree_min": 8850,
       "premiere_detection": "20261202194000",
       "derniere_detection": "20261208231000",
-      "derniere_vue_min": 70
+      "derniere_vue_min": 80
     },
     {
       "lat": 33.0197,
@@ -39,7 +39,7 @@
       "duree_min": 20,
       "premiere_detection": "20261208184000",
       "derniere_detection": "20261208190000",
-      "derniere_vue_min": 320
+      "derniere_vue_min": 330
     },
     {
       "lat": 33.0435,
@@ -50,7 +50,7 @@
       "duree_min": 20,
       "premiere_detection": "20261208184000",
       "derniere_detection": "20261208190000",
-      "derniere_vue_min": 320
+      "derniere_vue_min": 330
     },
     {
       "lat": 37.0671,
@@ -61,7 +61,7 @@
       "duree_min": 10,
       "premiere_detection": "20261208113000",
       "derniere_detection": "20261208114000",
-      "derniere_vue_min": 760
+      "derniere_vue_min": 770
     },
     {
       "lat": 31.5039,
@@ -72,7 +72,7 @@
       "duree_min": 0,
       "premiere_detection": "20261208105000",
       "derniere_detection": "20261208105000",
-      "derniere_vue_min": 810
+      "derniere_vue_min": 820
     },
     {
       "lat": 31.1726,
@@ -83,7 +83,7 @@
       "duree_min": 0,
       "premiere_detection": "20261208111000",
       "derniere_detection": "20261208111000",
-      "derniere_vue_min": 790
+      "derniere_vue_min": 800
     }
   ]
 }
