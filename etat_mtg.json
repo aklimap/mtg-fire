@@ -1,12 +1,11 @@
 {
-  "mis_a_jour": "2026-12-09T22:21:11+00:00",
+  "mis_a_jour": "2026-12-09T22:30:57+00:00",
   "sites": [
     {
       "lat": 31.6842,
       "lon": 6.0684,
       "categorie_max": 3,
       "trames": [
-        "20261208031000",
         "20261208032000",
         "20261208033000",
         "20261208034000",
@@ -65,20 +64,21 @@
         "20261209204000",
         "20261209210000",
         "20261209212000",
-        "20261209220000"
+        "20261209220000",
+        "20261209221000"
       ],
       "premiere": "20261127010000",
-      "derniere": "20261209220000",
+      "derniere": "20261209221000",
       "n_trames": 60,
-      "derniere_vue_min": 21,
+      "derniere_vue_min": 20,
       "permanente": true,
-      "duree_min": 18540,
+      "duree_min": 18550,
       "confirme": false,
       "statut": "PERMANENT"
     },
     {
-      "lat": 36.7471,
-      "lon": 6.2568,
+      "lat": 36.7469,
+      "lon": 6.257,
       "categorie_max": 3,
       "trames": [
         "20261202194000",
@@ -118,14 +118,15 @@
         "20261208213000",
         "20261208231000",
         "20261209195000",
-        "20261209202000"
+        "20261209202000",
+        "20261209221000"
       ],
       "premiere": "20261202194000",
-      "derniere": "20261209202000",
-      "n_trames": 38,
-      "derniere_vue_min": 121,
+      "derniere": "20261209221000",
+      "n_trames": 39,
+      "derniere_vue_min": 20,
       "permanente": true,
-      "duree_min": 10120,
+      "duree_min": 10230,
       "confirme": false,
       "statut": "PERMANENT"
     },
@@ -139,14 +140,15 @@
         "20261209202000",
         "20261209213000",
         "20261209215000",
-        "20261209220000"
+        "20261209220000",
+        "20261209221000"
       ],
       "premiere": "20261209094000",
-      "derniere": "20261209220000",
-      "n_trames": 6,
-      "derniere_vue_min": 21,
+      "derniere": "20261209221000",
+      "n_trames": 7,
+      "derniere_vue_min": 20,
       "permanente": false,
-      "duree_min": 740,
+      "duree_min": 750,
       "confirme": true,
       "statut": "CONFIRME"
     }
