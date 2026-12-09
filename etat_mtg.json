@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-09T23:10:54+00:00",
+  "mis_a_jour": "2026-12-09T23:20:44+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -70,7 +70,7 @@
       "premiere": "20261127010000",
       "derniere": "20261209221000",
       "n_trames": 60,
-      "derniere_vue_min": 60,
+      "derniere_vue_min": 70,
       "permanente": true,
       "duree_min": 18550,
       "confirme": false,
@@ -124,7 +124,7 @@
       "premiere": "20261202194000",
       "derniere": "20261209221000",
       "n_trames": 39,
-      "derniere_vue_min": 60,
+      "derniere_vue_min": 70,
       "permanente": true,
       "duree_min": 10230,
       "confirme": false,
@@ -133,7 +133,7 @@
     {
       "lat": 35.7886,
       "lon": -0.2401,
-      "categorie_max": 2,
+      "categorie_max": 3,
       "trames": [
         "20261209094000",
         "20261209100000",
@@ -143,14 +143,15 @@
         "20261209220000",
         "20261209221000",
         "20261209223000",
-        "20261209224000"
+        "20261209224000",
+        "20261209230000"
       ],
       "premiere": "20261209094000",
-      "derniere": "20261209224000",
-      "n_trames": 9,
-      "derniere_vue_min": 30,
+      "derniere": "20261209230000",
+      "n_trames": 10,
+      "derniere_vue_min": 20,
       "permanente": false,
-      "duree_min": 780,
+      "duree_min": 800,
       "confirme": true,
       "statut": "CONFIRME"
     }
