@@ -1,8 +1,8 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-08T23:51:21+00:00",
-  "periode_debut": "20261208233000",
-  "periode_fin": "20261208234000",
+  "mis_a_jour": "2026-12-09T00:01:21+00:00",
+  "periode_debut": "20261208234000",
+  "periode_fin": "20261208235000",
   "nombre": 7,
   "nombre_confirmes": 3,
   "seuil_confirmation_trames": 2,
@@ -14,9 +14,9 @@
       "categorie": 3,
       "statut": "PERMANENT",
       "n_trames": 60,
-      "duree_min": 17190,
+      "duree_min": 17200,
       "premiere_detection": "20261127010000",
-      "derniere_detection": "20261208233000",
+      "derniere_detection": "20261208234000",
       "derniere_vue_min": 21
     },
     {
@@ -28,7 +28,7 @@
       "duree_min": 8850,
       "premiere_detection": "20261202194000",
       "derniere_detection": "20261208231000",
-      "derniere_vue_min": 41
+      "derniere_vue_min": 51
     },
     {
       "lat": 33.0197,
@@ -39,7 +39,7 @@
       "duree_min": 20,
       "premiere_detection": "20261208184000",
       "derniere_detection": "20261208190000",
-      "derniere_vue_min": 291
+      "derniere_vue_min": 301
     },
     {
       "lat": 33.0435,
@@ -50,7 +50,7 @@
       "duree_min": 20,
       "premiere_detection": "20261208184000",
       "derniere_detection": "20261208190000",
-      "derniere_vue_min": 291
+      "derniere_vue_min": 301
     },
     {
       "lat": 37.0671,
@@ -61,7 +61,7 @@
       "duree_min": 10,
       "premiere_detection": "20261208113000",
       "derniere_detection": "20261208114000",
-      "derniere_vue_min": 731
+      "derniere_vue_min": 741
     },
     {
       "lat": 31.5039,
@@ -72,7 +72,7 @@
       "duree_min": 0,
       "premiere_detection": "20261208105000",
       "derniere_detection": "20261208105000",
-      "derniere_vue_min": 781
+      "derniere_vue_min": 791
     },
     {
       "lat": 31.1726,
@@ -83,7 +83,7 @@
       "duree_min": 0,
       "premiere_detection": "20261208111000",
       "derniere_detection": "20261208111000",
-      "derniere_vue_min": 761
+      "derniere_vue_min": 771
     }
   ]
 }
