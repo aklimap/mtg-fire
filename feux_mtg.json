@@ -1,9 +1,9 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-18T19:41:01+00:00",
-  "periode_debut": "20261218192000",
-  "periode_fin": "20261218193000",
-  "nombre": 10,
+  "mis_a_jour": "2026-12-18T19:51:05+00:00",
+  "periode_debut": "20261218193000",
+  "periode_fin": "20261218194000",
+  "nombre": 11,
   "nombre_confirmes": 2,
   "seuil_confirmation_trames": 2,
   "fenetre_suivi_heures": 24.0,
@@ -17,7 +17,7 @@
       "duree_min": 31220,
       "premiere_detection": "20261127010000",
       "derniere_detection": "20261218172000",
-      "derniere_vue_min": 141
+      "derniere_vue_min": 151
     },
     {
       "lat": 31.5039,
@@ -28,17 +28,17 @@
       "duree_min": 130,
       "premiere_detection": "20261218100000",
       "derniere_detection": "20261218121000",
-      "derniere_vue_min": 451
+      "derniere_vue_min": 461
     },
     {
-      "lat": 36.6131,
-      "lon": 5.1143,
+      "lat": 36.61,
+      "lon": 5.1137,
       "categorie": 3,
       "statut": "CONFIRME",
-      "n_trames": 6,
-      "duree_min": 200,
+      "n_trames": 7,
+      "duree_min": 210,
       "premiere_detection": "20261218160000",
-      "derniere_detection": "20261218192000",
+      "derniere_detection": "20261218193000",
       "derniere_vue_min": 21
     },
     {
@@ -50,7 +50,7 @@
       "duree_min": 1310,
       "premiere_detection": "20261217041000",
       "derniere_detection": "20261218020000",
-      "derniere_vue_min": 1061
+      "derniere_vue_min": 1071
     },
     {
       "lat": 36.2982,
@@ -61,7 +61,18 @@
       "duree_min": 0,
       "premiere_detection": "20261217205000",
       "derniere_detection": "20261217205000",
-      "derniere_vue_min": 1371
+      "derniere_vue_min": 1381
+    },
+    {
+      "lat": 36.7844,
+      "lon": 7.5123,
+      "categorie": 3,
+      "statut": "EN_ATTENTE",
+      "n_trames": 1,
+      "duree_min": 0,
+      "premiere_detection": "20261218193000",
+      "derniere_detection": "20261218193000",
+      "derniere_vue_min": 21
     },
     {
       "lat": 36.74,
@@ -72,7 +83,7 @@
       "duree_min": 0,
       "premiere_detection": "20261218020000",
       "derniere_detection": "20261218020000",
-      "derniere_vue_min": 1061
+      "derniere_vue_min": 1071
     },
     {
       "lat": 31.4812,
@@ -83,7 +94,7 @@
       "duree_min": 0,
       "premiere_detection": "20261218112000",
       "derniere_detection": "20261218112000",
-      "derniere_vue_min": 501
+      "derniere_vue_min": 511
     },
     {
       "lat": 31.5265,
@@ -94,7 +105,7 @@
       "duree_min": 0,
       "premiere_detection": "20261218114000",
       "derniere_detection": "20261218114000",
-      "derniere_vue_min": 481
+      "derniere_vue_min": 491
     },
     {
       "lat": 31.5301,
@@ -105,7 +116,7 @@
       "duree_min": 0,
       "premiere_detection": "20261218115000",
       "derniere_detection": "20261218115000",
-      "derniere_vue_min": 471
+      "derniere_vue_min": 481
     },
     {
       "lat": 36.5729,
@@ -116,7 +127,7 @@
       "duree_min": 0,
       "premiere_detection": "20261218192000",
       "derniere_detection": "20261218192000",
-      "derniere_vue_min": 21
+      "derniere_vue_min": 31
     }
   ]
 }
