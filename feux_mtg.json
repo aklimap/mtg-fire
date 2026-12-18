@@ -1,10 +1,10 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-18T11:01:23+00:00",
-  "periode_debut": "20261218104000",
-  "periode_fin": "20261218105000",
-  "nombre": 7,
-  "nombre_confirmes": 2,
+  "mis_a_jour": "2026-12-18T11:11:20+00:00",
+  "periode_debut": "20261218105000",
+  "periode_fin": "20261218110000",
+  "nombre": 6,
+  "nombre_confirmes": 1,
   "seuil_confirmation_trames": 2,
   "fenetre_suivi_heures": 24.0,
   "feux": [
@@ -17,28 +17,17 @@
       "duree_min": 30560,
       "premiere_detection": "20261127010000",
       "derniere_detection": "20261218062000",
-      "derniere_vue_min": 281
-    },
-    {
-      "lat": 37.0393,
-      "lon": -3.0842,
-      "categorie": 2,
-      "statut": "CONFIRME",
-      "n_trames": 7,
-      "duree_min": 80,
-      "premiere_detection": "20261217095000",
-      "derniere_detection": "20261217111000",
-      "derniere_vue_min": 1431
+      "derniere_vue_min": 291
     },
     {
       "lat": 31.5039,
       "lon": -6.5126,
       "categorie": 2,
       "statut": "CONFIRME",
-      "n_trames": 3,
-      "duree_min": 40,
+      "n_trames": 4,
+      "duree_min": 50,
       "premiere_detection": "20261218100000",
-      "derniere_detection": "20261218104000",
+      "derniere_detection": "20261218105000",
       "derniere_vue_min": 21
     },
     {
@@ -50,7 +39,7 @@
       "duree_min": 1310,
       "premiere_detection": "20261217041000",
       "derniere_detection": "20261218020000",
-      "derniere_vue_min": 541
+      "derniere_vue_min": 551
     },
     {
       "lat": 36.2982,
@@ -61,7 +50,7 @@
       "duree_min": 0,
       "premiere_detection": "20261217205000",
       "derniere_detection": "20261217205000",
-      "derniere_vue_min": 851
+      "derniere_vue_min": 861
     },
     {
       "lat": 36.2992,
@@ -72,7 +61,7 @@
       "duree_min": 0,
       "premiere_detection": "20261217123000",
       "derniere_detection": "20261217123000",
-      "derniere_vue_min": 1351
+      "derniere_vue_min": 1361
     },
     {
       "lat": 36.74,
@@ -83,7 +72,7 @@
       "duree_min": 0,
       "premiere_detection": "20261218020000",
       "derniere_detection": "20261218020000",
-      "derniere_vue_min": 541
+      "derniere_vue_min": 551
     }
   ]
 }
