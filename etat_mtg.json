@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-24T03:30:56+00:00",
+  "mis_a_jour": "2026-12-24T03:40:49+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -28,7 +28,7 @@
       "premiere": "20261223195000",
       "derniere": "20261224030000",
       "n_trames": 18,
-      "derniere_vue_min": 30,
+      "derniere_vue_min": 40,
       "permanente": true,
       "duree_min": 430,
       "confirme": false,
