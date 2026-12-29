@@ -1,8 +1,8 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-29T18:10:46+00:00",
-  "periode_debut": "20261229175000",
-  "periode_fin": "20261229180000",
+  "mis_a_jour": "2026-12-29T18:20:49+00:00",
+  "periode_debut": "20261229180000",
+  "periode_fin": "20261229181000",
   "nombre": 2,
   "nombre_confirmes": 1,
   "seuil_confirmation_trames": 2,
@@ -14,20 +14,20 @@
       "categorie": 3,
       "statut": "PERMANENT",
       "n_trames": 60,
-      "duree_min": 7820,
+      "duree_min": 8530,
       "premiere_detection": "20261223195000",
-      "derniere_detection": "20261229061000",
-      "derniere_vue_min": 720
+      "derniere_detection": "20261229180000",
+      "derniere_vue_min": 20
     },
     {
       "lat": 35.7886,
-      "lon": -0.2501,
+      "lon": -0.2502,
       "categorie": 3,
       "statut": "CONFIRME",
-      "n_trames": 8,
-      "duree_min": 720,
+      "n_trames": 9,
+      "duree_min": 730,
       "premiere_detection": "20261229055000",
-      "derniere_detection": "20261229175000",
+      "derniere_detection": "20261229180000",
       "derniere_vue_min": 20
     }
   ]
