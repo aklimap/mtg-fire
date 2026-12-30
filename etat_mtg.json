@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-30T12:50:45+00:00",
+  "mis_a_jour": "2026-12-30T13:01:05+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -70,7 +70,7 @@
       "premiere": "20261223195000",
       "derniere": "20261230063000",
       "n_trames": 60,
-      "derniere_vue_min": 380,
+      "derniere_vue_min": 391,
       "permanente": true,
       "duree_min": 9280,
       "confirme": false,
@@ -125,9 +125,26 @@
       "premiere": "20261229055000",
       "derniere": "20261230041000",
       "n_trames": 40,
-      "derniere_vue_min": 520,
+      "derniere_vue_min": 531,
       "permanente": false,
       "duree_min": 1340,
+      "confirme": true,
+      "statut": "CONFIRME"
+    },
+    {
+      "lat": 33.4571,
+      "lon": -7.9881,
+      "categorie_max": 2,
+      "trames": [
+        "20261230123000",
+        "20261230124000"
+      ],
+      "premiere": "20261230123000",
+      "derniere": "20261230124000",
+      "n_trames": 2,
+      "derniere_vue_min": 21,
+      "permanente": false,
+      "duree_min": 10,
       "confirme": true,
       "statut": "CONFIRME"
     },
@@ -141,27 +158,11 @@
       "premiere": "20261229182000",
       "derniere": "20261229182000",
       "n_trames": 1,
-      "derniere_vue_min": 1110,
+      "derniere_vue_min": 1121,
       "permanente": true,
       "duree_min": 0,
       "confirme": false,
       "statut": "PERMANENT"
-    },
-    {
-      "lat": 33.4573,
-      "lon": -7.9994,
-      "categorie_max": 2,
-      "trames": [
-        "20261230123000"
-      ],
-      "premiere": "20261230123000",
-      "derniere": "20261230123000",
-      "n_trames": 1,
-      "derniere_vue_min": 20,
-      "permanente": false,
-      "duree_min": 0,
-      "confirme": false,
-      "statut": "EN_ATTENTE"
     },
     {
       "lat": 33.4806,
@@ -173,7 +174,23 @@
       "premiere": "20261230123000",
       "derniere": "20261230123000",
       "n_trames": 1,
-      "derniere_vue_min": 20,
+      "derniere_vue_min": 31,
+      "permanente": false,
+      "duree_min": 0,
+      "confirme": false,
+      "statut": "EN_ATTENTE"
+    },
+    {
+      "lat": 33.4799,
+      "lon": -7.9119,
+      "categorie_max": 2,
+      "trames": [
+        "20261230124000"
+      ],
+      "premiere": "20261230124000",
+      "derniere": "20261230124000",
+      "n_trames": 1,
+      "derniere_vue_min": 21,
       "permanente": false,
       "duree_min": 0,
       "confirme": false,
