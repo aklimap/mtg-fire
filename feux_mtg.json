@@ -1,9 +1,9 @@
 {
   "source": "MTG",
-  "mis_a_jour": "2026-12-30T18:10:50+00:00",
-  "periode_debut": "20261230175000",
-  "periode_fin": "20261230180000",
-  "nombre": 7,
+  "mis_a_jour": "2026-12-30T18:20:49+00:00",
+  "periode_debut": "20261230180000",
+  "periode_fin": "20261230181000",
+  "nombre": 6,
   "nombre_confirmes": 3,
   "seuil_confirmation_trames": 2,
   "fenetre_suivi_heures": 24.0,
@@ -17,7 +17,7 @@
       "duree_min": 9960,
       "premiere_detection": "20261223195000",
       "derniere_detection": "20261230175000",
-      "derniere_vue_min": 20
+      "derniere_vue_min": 30
     },
     {
       "lat": 35.7886,
@@ -28,7 +28,7 @@
       "duree_min": 1340,
       "premiere_detection": "20261229055000",
       "derniere_detection": "20261230041000",
-      "derniere_vue_min": 840
+      "derniere_vue_min": 850
     },
     {
       "lat": 33.4571,
@@ -39,7 +39,7 @@
       "duree_min": 10,
       "premiere_detection": "20261230123000",
       "derniere_detection": "20261230124000",
-      "derniere_vue_min": 330
+      "derniere_vue_min": 340
     },
     {
       "lat": 33.4797,
@@ -50,18 +50,7 @@
       "duree_min": 10,
       "premiere_detection": "20261230124000",
       "derniere_detection": "20261230125000",
-      "derniere_vue_min": 320
-    },
-    {
-      "lat": 36.7655,
-      "lon": 6.2681,
-      "categorie": 3,
-      "statut": "PERMANENT",
-      "n_trames": 1,
-      "duree_min": 0,
-      "premiere_detection": "20261229182000",
-      "derniere_detection": "20261229182000",
-      "derniere_vue_min": 1430
+      "derniere_vue_min": 330
     },
     {
       "lat": 33.4806,
@@ -72,7 +61,7 @@
       "duree_min": 0,
       "premiere_detection": "20261230123000",
       "derniere_detection": "20261230123000",
-      "derniere_vue_min": 340
+      "derniere_vue_min": 350
     },
     {
       "lat": 36.74,
@@ -83,7 +72,7 @@
       "duree_min": 0,
       "premiere_detection": "20261230172000",
       "derniere_detection": "20261230172000",
-      "derniere_vue_min": 50
+      "derniere_vue_min": 60
     }
   ]
 }

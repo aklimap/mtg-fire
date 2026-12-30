@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-30T18:10:50+00:00",
+  "mis_a_jour": "2026-12-30T18:20:49+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -70,7 +70,7 @@
       "premiere": "20261223195000",
       "derniere": "20261230175000",
       "n_trames": 60,
-      "derniere_vue_min": 20,
+      "derniere_vue_min": 30,
       "permanente": true,
       "duree_min": 9960,
       "confirme": false,
@@ -125,7 +125,7 @@
       "premiere": "20261229055000",
       "derniere": "20261230041000",
       "n_trames": 40,
-      "derniere_vue_min": 840,
+      "derniere_vue_min": 850,
       "permanente": false,
       "duree_min": 1340,
       "confirme": true,
@@ -142,7 +142,7 @@
       "premiere": "20261230123000",
       "derniere": "20261230124000",
       "n_trames": 2,
-      "derniere_vue_min": 330,
+      "derniere_vue_min": 340,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
@@ -159,27 +159,11 @@
       "premiere": "20261230124000",
       "derniere": "20261230125000",
       "n_trames": 2,
-      "derniere_vue_min": 320,
+      "derniere_vue_min": 330,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
       "statut": "CONFIRME"
-    },
-    {
-      "lat": 36.7655,
-      "lon": 6.2681,
-      "categorie_max": 3,
-      "trames": [
-        "20261229182000"
-      ],
-      "premiere": "20261229182000",
-      "derniere": "20261229182000",
-      "n_trames": 1,
-      "derniere_vue_min": 1430,
-      "permanente": true,
-      "duree_min": 0,
-      "confirme": false,
-      "statut": "PERMANENT"
     },
     {
       "lat": 33.4806,
@@ -191,7 +175,7 @@
       "premiere": "20261230123000",
       "derniere": "20261230123000",
       "n_trames": 1,
-      "derniere_vue_min": 340,
+      "derniere_vue_min": 350,
       "permanente": false,
       "duree_min": 0,
       "confirme": false,
@@ -207,7 +191,7 @@
       "premiere": "20261230172000",
       "derniere": "20261230172000",
       "n_trames": 1,
-      "derniere_vue_min": 50,
+      "derniere_vue_min": 60,
       "permanente": true,
       "duree_min": 0,
       "confirme": false,
