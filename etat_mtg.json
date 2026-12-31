@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-31T04:20:44+00:00",
+  "mis_a_jour": "2026-12-31T04:31:16+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -70,7 +70,7 @@
       "premiere": "20261223195000",
       "derniere": "20261231035000",
       "n_trames": 60,
-      "derniere_vue_min": 30,
+      "derniere_vue_min": 41,
       "permanente": true,
       "duree_min": 10560,
       "confirme": false,
@@ -87,7 +87,7 @@
       "premiere": "20261230123000",
       "derniere": "20261230124000",
       "n_trames": 2,
-      "derniere_vue_min": 940,
+      "derniere_vue_min": 951,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
@@ -104,11 +104,28 @@
       "premiere": "20261230124000",
       "derniere": "20261230125000",
       "n_trames": 2,
-      "derniere_vue_min": 930,
+      "derniere_vue_min": 941,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
       "statut": "CONFIRME"
+    },
+    {
+      "lat": 36.7399,
+      "lon": 6.254,
+      "categorie_max": 2,
+      "trames": [
+        "20261230172000",
+        "20261231041000"
+      ],
+      "premiere": "20261230172000",
+      "derniere": "20261231041000",
+      "n_trames": 2,
+      "derniere_vue_min": 21,
+      "permanente": true,
+      "duree_min": 650,
+      "confirme": false,
+      "statut": "PERMANENT"
     },
     {
       "lat": 33.4806,
@@ -120,27 +137,11 @@
       "premiere": "20261230123000",
       "derniere": "20261230123000",
       "n_trames": 1,
-      "derniere_vue_min": 950,
+      "derniere_vue_min": 961,
       "permanente": false,
       "duree_min": 0,
       "confirme": false,
       "statut": "EN_ATTENTE"
-    },
-    {
-      "lat": 36.74,
-      "lon": 6.2657,
-      "categorie_max": 2,
-      "trames": [
-        "20261230172000"
-      ],
-      "premiere": "20261230172000",
-      "derniere": "20261230172000",
-      "n_trames": 1,
-      "derniere_vue_min": 660,
-      "permanente": true,
-      "duree_min": 0,
-      "confirme": false,
-      "statut": "PERMANENT"
     }
   ]
 }
