@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-31T06:10:56+00:00",
+  "mis_a_jour": "2026-12-31T06:21:06+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -70,9 +70,27 @@
       "premiere": "20261223195000",
       "derniere": "20261231043000",
       "n_trames": 60,
-      "derniere_vue_min": 100,
+      "derniere_vue_min": 111,
       "permanente": true,
       "duree_min": 10600,
+      "confirme": false,
+      "statut": "PERMANENT"
+    },
+    {
+      "lat": 36.7483,
+      "lon": 6.2483,
+      "categorie_max": 2,
+      "trames": [
+        "20261230172000",
+        "20261231041000",
+        "20261231060000"
+      ],
+      "premiere": "20261230172000",
+      "derniere": "20261231060000",
+      "n_trames": 3,
+      "derniere_vue_min": 21,
+      "permanente": true,
+      "duree_min": 760,
       "confirme": false,
       "statut": "PERMANENT"
     },
@@ -87,7 +105,7 @@
       "premiere": "20261230123000",
       "derniere": "20261230124000",
       "n_trames": 2,
-      "derniere_vue_min": 1050,
+      "derniere_vue_min": 1061,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
@@ -104,28 +122,11 @@
       "premiere": "20261230124000",
       "derniere": "20261230125000",
       "n_trames": 2,
-      "derniere_vue_min": 1040,
+      "derniere_vue_min": 1051,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
       "statut": "CONFIRME"
-    },
-    {
-      "lat": 36.7399,
-      "lon": 6.254,
-      "categorie_max": 2,
-      "trames": [
-        "20261230172000",
-        "20261231041000"
-      ],
-      "premiere": "20261230172000",
-      "derniere": "20261231041000",
-      "n_trames": 2,
-      "derniere_vue_min": 120,
-      "permanente": true,
-      "duree_min": 650,
-      "confirme": false,
-      "statut": "PERMANENT"
     },
     {
       "lat": 33.4806,
@@ -137,7 +138,7 @@
       "premiere": "20261230123000",
       "derniere": "20261230123000",
       "n_trames": 1,
-      "derniere_vue_min": 1060,
+      "derniere_vue_min": 1071,
       "permanente": false,
       "duree_min": 0,
       "confirme": false,
