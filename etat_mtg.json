@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2027-01-01T17:31:46+00:00",
+  "mis_a_jour": "2027-01-01T17:40:59+00:00",
   "sites": [
     {
       "lat": 31.6842,
@@ -70,7 +70,7 @@
       "premiere": "20261223195000",
       "derniere": "20270101062000",
       "n_trames": 60,
-      "derniere_vue_min": 671,
+      "derniere_vue_min": 680,
       "permanente": true,
       "duree_min": 12150,
       "confirme": false,
@@ -78,19 +78,20 @@
     },
     {
       "lat": 36.8372,
-      "lon": -3.435,
+      "lon": -3.436,
       "categorie_max": 3,
       "trames": [
         "20270101163000",
         "20270101170000",
-        "20270101171000"
+        "20270101171000",
+        "20270101172000"
       ],
       "premiere": "20270101163000",
-      "derniere": "20270101171000",
-      "n_trames": 3,
-      "derniere_vue_min": 21,
+      "derniere": "20270101172000",
+      "n_trames": 4,
+      "derniere_vue_min": 20,
       "permanente": false,
-      "duree_min": 40,
+      "duree_min": 50,
       "confirme": true,
       "statut": "CONFIRME"
     },
@@ -105,7 +106,7 @@
       "premiere": "20270101115000",
       "derniere": "20270101120000",
       "n_trames": 2,
-      "derniere_vue_min": 331,
+      "derniere_vue_min": 340,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
@@ -122,7 +123,7 @@
       "premiere": "20270101125000",
       "derniere": "20270101130000",
       "n_trames": 2,
-      "derniere_vue_min": 271,
+      "derniere_vue_min": 280,
       "permanente": false,
       "duree_min": 10,
       "confirme": true,
@@ -138,7 +139,7 @@
       "premiere": "20270101111000",
       "derniere": "20270101111000",
       "n_trames": 1,
-      "derniere_vue_min": 381,
+      "derniere_vue_min": 390,
       "permanente": false,
       "duree_min": 0,
       "confirme": false,
@@ -154,7 +155,7 @@
       "premiere": "20270101120000",
       "derniere": "20270101120000",
       "n_trames": 1,
-      "derniere_vue_min": 331,
+      "derniere_vue_min": 340,
       "permanente": false,
       "duree_min": 0,
       "confirme": false,
